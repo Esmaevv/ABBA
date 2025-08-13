@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABBA Live in Wellington!</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-disco {
+            /* Create a vibrant gradient background with disco colors */
+            background: radial-gradient(circle, rgba(255,105,180,1) 0%, rgba(255,20,147,1) 35%, rgba(138,43,226,1) 100%);
+            background-size: 200% 200%;
+            animation: gradient-animation 15s ease infinite;
+        }
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="bg-disco min-h-screen text-white flex items-center justify-center p-4">
+
+    <!-- Main container for the ad -->
+    <div class="bg-white bg-opacity-10 backdrop-filter backdrop-blur-lg rounded-3xl shadow-xl p-8 md:p-12 max-w-4xl w-full text-center border border-white border-opacity-30">
+        
+        <!-- Header Section -->
+        <header class="mb-8">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-2 tracking-wide">
+                YOU JUST GOT PHISHED SON!
+            </h1>
+            <h2 class="text-2xl md:text-3xl font-light text-yellow-300">
+                HAHAHAHAHAHAHAHAHA
+            </h2>
+        </header>
+        
+       <!-- Rick Roll GIF -->
+<div class="mb-8">
+    <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.gif" 
+         alt="Rick Roll" 
+         class="w-full h-auto rounded-xl shadow-lg border-2 border-yellow-300">
+</div>
+
+
+        <!-- Event Details Section -->
+        <section class="grid md:grid-cols-3 gap-4 md:gap-8 text-left mb-10">
+            <div class="bg-white bg-opacity-20 p-6 rounded-2xl shadow-inner transition-transform duration-300 hover:scale-105">
+                <h3 class="text-xl md:text-2xl font-bold mb-2 text-yellow-300">Date</h3>
+                <p class="text-lg md:text-xl font-medium">ESMAE IS THE BOMB</p>
+            </div>
+            <div class="bg-white bg-opacity-20 p-6 rounded-2xl shadow-inner transition-transform duration-300 hover:scale-105">
+                <h3 class="text-xl md:text-2xl font-bold mb-2 text-yellow-300">Venue</h3>
+                <p class="text-lg md:text-xl font-medium">I WIN I WIN I WIN</p>
+            </div>
+            <div class="bg-white bg-opacity-20 p-6 rounded-2xl shadow-inner transition-transform duration-300 hover:scale-105">
+                <h3 class="text-xl md:text-2xl font-bold mb-2 text-yellow-300">HAHAHAHA</h3>
+                <p class="text-lg md:text-xl font-medium">ESMAE IS THE BEST</p>
+            </div>
+        </section>
+
+        <!-- Call-to-Action Button -->
+        <div class="relative">
+            <button id="getTicketsBtn" class="bg-yellow-400 text-purple-900 font-bold py-4 px-10 rounded-full text-xl md:text-2xl uppercase tracking-widest transition-all duration-300 transform hover:scale-110 hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-yellow-400 focus:ring-opacity-50">
+                Get Phished Now!
+            </button>
+            <!-- Message box for ticket status -->
+            <div id="messageBox" class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 p-3 bg-purple-900 text-white rounded-lg shadow-lg opacity-0 transition-opacity duration-300 pointer-events-none">
+                Phishing will be available soon!
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Get the button and the message box
+        const getTicketsBtn = document.getElementById('getTicketsBtn');
+        const messageBox = document.getElementById('messageBox');
+
+        // Add a click event listener to the button
+        getTicketsBtn.addEventListener('click', () => {
+            // Show the message box
+            messageBox.classList.remove('opacity-0', 'pointer-events-none');
+            messageBox.classList.add('opacity-100');
+
+            // Hide the message box after 3 seconds
+            setTimeout(() => {
+                messageBox.classList.remove('opacity-100');
+                messageBox.classList.add('opacity-0', 'pointer-events-none');
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
